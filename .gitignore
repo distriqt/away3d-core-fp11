@@ -13,3 +13,7 @@ target/
 .project
 .DS_Store
 *.iml
+
+# AIR package build outputs & local overrides
+dist/
+user.properties
