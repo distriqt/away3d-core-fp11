@@ -1,8 +1,8 @@
-# Away3D 4 (away3d-core-fp11)
+# Away3D 
 
-**Away3D 4** (v4.1.6) is an open-source, GPU-accelerated real-time 3D graphics engine for ActionScript 3 and Stage3D, packaged for Adobe AIR via [apm (AIR Package Manager)](https://github.com/airsdk/apm).
+**Away3D** is an open-source, GPU-accelerated real-time 3D graphics engine for ActionScript 3 and Stage3D, packaged for Adobe AIR via [apm (AIR Package Manager)](https://github.com/airsdk/apm).
 
-This repository is a fork of [away3d/away3d-core-fp11](https://github.com/away3d/away3d-core-fp11) (tagged `v4.1.6`) adding `apm` build and release packaging.
+This repository is a fork of [away3d/away3d-core-fp11](https://github.com/away3d/away3d-core-fp11) adding `apm` build and release packaging.
 
 ## Installation
 
